@@ -28,10 +28,9 @@ churners when a bank can contact only 5%, 10% or 20% of its customers.
 | `00_eda.ipynb` | A | Data checks and EDA figures |
 | `01_kaggle_repro.ipynb` | A | Kaggle baseline reproduction table |
 | `02_rq1_objectives.ipynb` | B | RQ1 tables and gains chart |
-| `03_rq2_selection.ipynb` | C | RQ2 tables |
-| `04_rq3_calibration.ipynb` | C | RQ3 tables, reliability diagrams, cost sensitivity |
+| `03_rq2_selection.ipynb` | A | RQ2 tables |
+| `04_rq3_calibration.ipynb` | C | RQ3 reliability diagrams and threshold tables |
 | `05_final_test.ipynb` | A | Final test-set tables with confidence intervals |
-| `06_demo.ipynb` | C | Budget-slider demo |
 
 ## Setup
 
