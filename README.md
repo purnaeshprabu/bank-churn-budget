@@ -35,21 +35,35 @@ churners when a bank can contact only 5%, 10% or 20% of its customers.
 
 ## Setup
 
+### Option 1: Google Colab (default, nothing to install)
+
+1. In Colab: **File → Open notebook → GitHub**, search `purnaeshprabu/bank-churn-budget`, and open your notebook.
+2. Run the first cell. It clones the repo (or pulls the latest version), makes `src/` importable,
+   and asks you to upload `Bank_Churn.csv` if the file is not in the repo.
+3. Save your work with **File → Save a copy in GitHub** → this repo, branch `main`,
+   the same path (e.g. `notebooks/02_rq1_objectives.ipynb`), with a short commit message.
+4. Small output files (e.g. tuned parameters as JSON) go up with **Add file → Upload files**
+   on the GitHub page, into the matching `results/` folder.
+
+### Option 2: Local Python (for anyone comfortable with it)
+
 ```bash
-git clone <repo-url>
+git clone https://github.com/purnaeshprabu/bank-churn-budget.git
 cd bank-churn-budget
-python -m venv .venv
+python3 -m venv .venv              # Python 3.11 or newer
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Download `Bank_Churn.csv` from the Kaggle page above into `data/`.
+Download `Bank_Churn.csv` from the Kaggle page above into `data/`, then open the notebooks
+in VS Code or Jupyter. Use `git pull` before you start and `git push` when you finish.
 
 ## Rules
 
+- **One owner per notebook** (see the table above). Only the owner saves it, so nobody overwrites anyone.
+- `src/` is edited only by Member A; everyone else gets updates by rerunning the first cell.
 - Never load the test rows outside `05_final_test.ipynb`.
 - All preprocessing is fitted inside CV folds via `src/harness.py`.
-- One branch per member; merge to `main` after another member has looked at it.
 
 ## Attribution
 
