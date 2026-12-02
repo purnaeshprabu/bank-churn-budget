@@ -90,8 +90,11 @@ row order, so every metric is deterministic.
 
 ## Attribution
 
-Parts of `01_kaggle_repro.ipynb` adapt code from
+`src/kaggle_baseline.py` and `01_kaggle_repro.ipynb` reimplement the feature engineering,
+robust scaler, encoding and tuned hyperparameters of
 [Simge Erek's notebook](https://www.kaggle.com/code/simgeerek/churn-prediction-using-machine-learning).
+The Kaggle baseline used in every comparison is her tuned LightGBM, re-evaluated leakage-free:
+`run_oof(make_simge_pipeline("lgbm"), X, y, "kaggle__simge_lgbm")`.
 
 ## Data license
 
