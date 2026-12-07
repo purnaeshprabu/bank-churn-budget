@@ -1,0 +1,7 @@
+{
+  "base_params": "rq2_lr__roc_auc",
+  "calibration": "isotonic",
+  "threshold": 0.2589928057553957,
+  "cv_mean_brier": 0.13633390514188864,
+  "rule": "calibration with lowest CV Brier; F1-optimal threshold on training OOF predictions"
+}

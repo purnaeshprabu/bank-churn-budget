@@ -1,0 +1,7 @@
+{
+  "base_params": "rq2_lgbm__roc_auc",
+  "calibration": "sigmoid",
+  "threshold": 0.29633353674134594,
+  "cv_mean_brier": 0.10223819669300441,
+  "rule": "calibration with lowest CV Brier; F1-optimal threshold on training OOF predictions"
+}

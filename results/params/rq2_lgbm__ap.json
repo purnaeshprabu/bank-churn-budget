@@ -1,0 +1,9 @@
+{
+  "model__colsample_bytree": 0.7137178841400504,
+  "model__learning_rate": 0.04782685698834845,
+  "model__min_child_samples": 51,
+  "model__n_estimators": 105,
+  "model__num_leaves": 10,
+  "model__subsample": 0.6139888783010877,
+  "model__subsample_freq": 1
+}
